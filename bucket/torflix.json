@@ -1,5 +1,5 @@
 {
-    "version": "0.35.0",
+    "version": "0.36.0",
     "description": "Torrent video streaming and downloads with a built-in player.",
     "homepage": "https://github.com/gary23w/torflix",
     "license": "MIT OR Apache-2.0",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gary23w/torflix/releases/download/v0.35.0/Torflix-0.35.0-win.zip",
-            "hash": "712ca0d8dcf3b5c1130cc8c8cf6acfcdd5f9914d61f6a0ffbeeba134601d7800"
+            "url": "https://github.com/gary23w/torflix/releases/download/v0.36.0/Torflix-0.36.0-win.zip",
+            "hash": "e58eb2e561d8adc37b8e1549d577d45740d617fcfa93bee6567e0de49000802c"
         },
         "arm64": {
-            "url": "https://github.com/gary23w/torflix/releases/download/v0.35.0/Torflix-0.35.0-win-arm64.zip",
-            "hash": "37a486115c1928f9ec661b2935a90f3c15b396586a8f9f8b7d0334b7c15f8edf"
+            "url": "https://github.com/gary23w/torflix/releases/download/v0.36.0/Torflix-0.36.0-win-arm64.zip",
+            "hash": "a9b959a049ba0af8c28d326d6180819ed0a124f374c4fc76166b249a8348a669"
         }
     },
     "bin": "Torflix.exe",
